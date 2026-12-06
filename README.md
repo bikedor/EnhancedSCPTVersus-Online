@@ -1,4 +1,3 @@
-```markdown
 # <img src="Images/icon.png" width="32"> Enhanced SCPT Versus — Online
 
 Client build of [Joshhhuaaa's Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus) 1.4 for the self-hosted Pandora Tomorrow server.
@@ -41,4 +40,3 @@ If a warning appears:
 - Based on [Joshhhuaaa / Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus).
 - Online protocol work is built on reverse engineering of the ubi.com system by [Michał Kapała](https://github.com/michal-kapala).
 - Server implementation based on [DigitalCyberSoft / ubi-gs-go](https://github.com/DigitalCyberSoft/ubi-gs-go).
-```
