@@ -19,6 +19,8 @@ An optional host-side NAT ping change (25 seconds → 5 seconds) may be added la
 5. Select **ubi.com** and create a new account.
 6. The account is created and the game logs into the revival server.
 
+## Server
+
 Server, hosts-file steps, and setup:  
 https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 
