@@ -2,7 +2,7 @@
 
 Joshhhuaaa's [Enhanced SCPT Versus 1.4](https://github.com/Joshhhuaaa/EnhancedSCPTVersus), ready to play online on the self-hosted Pandora Tomorrow revival server. No Radmin VPN, ZeroTier, hosts-file edits or port forwarding needed.
 
-Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to play online, plus the quality-of-life additions below.
+Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to play online, plus the quality-of-life additions below. Grok and Claude helped with this project.
 
 **Everything is in one download.** The pack is the full game, already set up for the revival server, with the mouse fix and the Xbox River Mall map included. Extract it and play; there is nothing else to install or patch.
 
