@@ -4,7 +4,7 @@ Joshhhuaaa's [Enhanced SCPT Versus 1.4](https://github.com/Joshhhuaaa/EnhancedSC
 
 Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to play online, plus the quality-of-life additions below. Grok and Claude helped with this project.
 
-**Everything is in one download.** The pack is the full game, already set up for the revival server, with the mouse fix and the Xbox River Mall map included. Extract it and play; there is nothing else to install or patch.
+**Everything is in one download.** The pack is the full game, already set up for the revival server, with the mouse fix, the widescreen fixes and the Xbox River Mall map included. Extract it and play; there is nothing else to install or patch.
 
 **[Download the latest release](https://github.com/bikedor/EnhancedSCPTVersus-Online/releases/latest)** — the release page has the full guide: hosting, controller settings, troubleshooting and known issues.
 
@@ -19,6 +19,8 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **Mouse fix for high polling rates (new).** Mice set to 500 Hz, 1000 Hz or higher used to barely move the view, and players had to turn their mouse down to 125 Hz. The game only used the last mouse report of each frame; the pack now adds them all up, so any polling rate works. No mouse software needed.
 - **Frame rate fix.** On many Windows 10 and 11 PCs the game ran at 21–22 frames a second instead of its intended 30–31. It now runs at 30–31 on every PC, so everyone in a match moves at the same rate.
 - **Lock-out timer.** When a spy trips an alarm that locks the objectives, a padlock and a countdown show how long they stay locked, for spies and mercenaries alike. A new feature in the style of Chaos Theory; the PC game only ever showed a text message.
+- **Widescreen 3D view (new).** On a 16:9 screen the game world used to be a 4:3 picture stretched sideways, so spies and mercenaries looked about a third too wide. Everything now keeps its proper 4:3 proportions, and you see a little more at the left and right instead.
+- **Motion tracking boxes fixed (new).** On widescreen the mercenary's motion-tracking boxes no longer drift away from what they track: the picture in each box sits inside its brackets and follows the moving target, as on the Xbox.
 - **Widescreen HUD.** On a 16:9 screen the HUD keeps its proper shape, including the spectator view and the mercenary's mine menu.
 - **3D audio restored.** Positional sound and EAX reverb work again on modern Windows (DSOAL with OpenAL Soft, plus a replacement `eax.dll` made for this pack).
 - **Xbox River Mall (experimental).** The Xbox Live version of River Mall converted to PC, included as an extra map.
@@ -50,6 +52,13 @@ Josh's original pack advised setting your mouse to 125 Hz. With this pack you ca
 
 This fix is new. Feedback is welcome: mouse model, polling rate, DPI and the sensitivity that felt right.
 
+## Widescreen
+
+On a 16:9 (or wider) screen the 3D view is drawn for your screen's real shape: characters and the level keep the same proportions as at 4:3, the view up and down is the same as at 4:3, and the extra width shows more at the sides. At 640x480 or any other 4:3 resolution nothing changes.
+
+- `WidescreenView=0` under `[Display]` in `System\pt_controller.ini` turns it off (the old stretched picture).
+- It only changes your own picture; it does not affect other players, and players with and without it can play together.
+
 ## Xbox River Mall (experimental)
 
 The pack includes a test build of the Xbox version of River Mall converted to PC. It appears in the map list as its own map, "Xbox River Mall", and the regular River Mall is not changed.
@@ -75,5 +84,5 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Based on [Joshhhuaaa / Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus).
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
-- Online revival, controller support, mouse fix, widescreen HUD, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Online revival, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
