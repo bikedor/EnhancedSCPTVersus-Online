@@ -85,4 +85,5 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
 - Online revival, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
