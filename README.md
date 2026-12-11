@@ -6,11 +6,18 @@ Joshhhuaaa's [Enhanced SCPT Versus 1.4](https://github.com/Joshhhuaaa/EnhancedSC
 
 Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to play online, plus the quality-of-life additions below.
 
-**Everything is in one download.** The pack is the full game, already set up for the revival server, with dedicated servers, the mouse fix, the widescreen fixes and the Xbox River Mall map included. Extract it and play; there is nothing else to install or patch.
+**Everything is in one download.** The pack is the full game, already set up for the revival server, with dedicated and headless servers, the mouse fix, the widescreen fixes and the Xbox River Mall map included. Extract it and play; there is nothing else to install or patch.
 
 **[Download the latest release](https://github.com/bikedor/EnhancedSCPTVersus-Online/releases/latest)** — the release page has the full guide: hosting, dedicated servers, controller settings, troubleshooting and known issues.
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
+
+## New in the December 11 update
+
+- **Headless dedicated servers.** The game can now run as a server only, with no window, graphics or menus, for a PC or rented Windows server that stays on. Start it with `System\Start headless server.bat`. The match starts by itself when everyone is Ready, and after each match the players return to the lobby with the results page. See [Headless server](#headless-server).
+- **Team changes show at once on a headless server**, even when switching quickly (before, this could end in "The game session is no longer available").
+- **Results page after a match**, and the **"Waiting for players" screen** when a match loads, on a headless server.
+- **Lighter logging.** Log files are kept open instead of reopened for every line, which had slowed the game on older PCs.
 
 ## New in the December 10 update
 
@@ -23,8 +30,9 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 
 - **Connects to the revival server by itself.** A small `dinput8.dll` with `server.ini` points the game at the server.
 - **Anyone can host.** The game checks in with the server every 5 seconds instead of 25, so players can join a host behind a strict router or a VPN, including after Revenge team swaps and map changes.
-- **Dedicated servers (new).** See [Dedicated servers](#dedicated-servers).
-- **Server list auto refresh (new).**
+- **Dedicated servers.** See [Dedicated servers](#dedicated-servers).
+- **Headless servers (new).** The game run with no window, for a server that stays on. See [Headless server](#headless-server).
+- **Server list auto refresh.**
 - **Login fix.** The ubi.com login timeout is 120 seconds instead of 10.
 - **Controller support.** Xbox, PlayStation and Nintendo Switch Pro controllers with the original Xbox button layout for spy and mercenary. Rumble on Xbox controllers and on the Switch Pro Controller over USB.
 - **Mouse fix for high polling rates.** Mice set to 500 Hz, 1000 Hz or higher used to barely move the view, and players had to turn their mouse down to 125 Hz. The game only used the last mouse report of each frame; the pack now adds them all up, so any polling rate works. No mouse software needed.
@@ -78,6 +86,18 @@ Everyone should be on this version: the host for the dedicated server and the ch
 
 Settings in `System\pt_controller.ini`: `ChatCommands=0` under `[Server]` turns the chat commands off; `ServerListRefresh=0` under `[Menus]` turns the server list auto refresh off.
 
+## Headless server
+
+A headless server is the game run as a server only: no window, no graphics, no menus. It is meant for a PC or a rented Windows server that stays on, so there is always a room to join. It behaves like a dedicated server: no team slot, and the players in the lobby run the match.
+
+- **Start it:** open `System\Start headless server.bat`. A small console window stays open while the server runs; close it to stop the server.
+- **Playing:** players pick the map and mode in chat as above and press Ready. With at least 2 players, everyone Ready and a player on each team, a 5-second countdown shows in chat and the match starts. After the match everyone returns to the lobby with the results page and can play again.
+- **Listing it online:** set `RoomID` under `[Server]` in `System\pt_controller.ini` to the room number the online server's operator gives you (0 = not listed).
+- **Firewall:** allow the game on both Private and Public networks on the server PC. The game's port is UDP 8888.
+- **Logs:** `System\pt_controller.log` and `System\pt_server.log`.
+
+Headless servers are new and have been tested with 2 players over several rounds. Reports are welcome, with the logs and `System\pt_crash.log`.
+
 ## Mouse
 
 Josh's original pack advised setting your mouse to 125 Hz. With this pack you can leave it at any polling rate.
@@ -121,6 +141,6 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Based on [Joshhhuaaa / Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus).
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
-- Online revival, dedicated servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
