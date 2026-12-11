@@ -17,6 +17,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **Headless dedicated servers.** The game can now run as a server only, with no window, graphics or menus, for a PC or rented Windows server that stays on. Start it with `System\Start headless server.bat`. The match starts by itself when everyone is Ready, and after each match the players return to the lobby with the results page. See [Headless server](#headless-server).
 - **Team changes show at once on a headless server**, even when switching quickly (before, this could end in "The game session is no longer available").
 - **Results page after a match**, and the **"Waiting for players" screen** when a match loads, on a headless server.
+- **Objectives no longer crash a headless server.** Starting on an objective used to crash the server and drop every player.
 - **Lighter logging.** Log files are kept open instead of reopened for every line, which had slowed the game on older PCs.
 
 ## New in the December 10 update
