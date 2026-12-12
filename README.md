@@ -12,6 +12,11 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 12 update
+
+- **One more headless-server crash guarded:** a mercenary's gun laser could crash a server with no window, the same kind of crash as the chaff one. Found by scanning the game before it happened in a match.
+- **Checked for Windows 10.** Nothing in the pack needs Windows 11.
+
 ## New in the December 11 update
 
 - **Headless dedicated servers.** The game can now run as a server only, with no window, graphics or menus, for a PC or rented Windows server that stays on. Start it with `System\Start headless server.bat`. The match starts by itself when everyone is Ready, and after each match the players return to the lobby with the results page. See [Headless server](#headless-server).
