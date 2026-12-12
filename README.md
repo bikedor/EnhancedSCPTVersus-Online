@@ -16,6 +16,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 
 - **One more headless-server crash guarded:** a mercenary's gun laser could crash a server with no window, the same kind of crash as the chaff one. Found by scanning the game before it happened in a match.
 - **Checked for Windows 10.** Nothing in the pack needs Windows 11.
+- **Always-on servers: host from a window, not headless.** In headless mode the game's own scripts switch off spy traps and some mine sounds, and the sticky camera's gas doesn't follow the camera. A small game window hosting with **Dedicated server** ticked behaves like a player hosting. Details on the release page.
 
 ## New in the December 11 update
 
@@ -97,6 +98,8 @@ Everyone should be on this version: the host for the dedicated server and the ch
 Settings in `System\pt_controller.ini`: `ChatCommands=0` under `[Server]` turns the chat commands off; `ServerListRefresh=0` under `[Menus]` turns the server list auto refresh off.
 
 ## Headless server
+
+> **Limits found in testing:** in headless mode the game's own scripts switch off spy traps and some mine sounds, and the sticky camera's gas doesn't follow where the camera looks. For an always-on server, run the game in a small window and create the room with **Dedicated server** ticked instead; it behaves like a player hosting. On a server PC without its own screen, disconnect Remote Desktop with `tscon` to the console rather than closing it, and if the game opens fullscreen set `FullScreenMode = false` and `AppControlledScreenMode = false` in that copy's `System\dgVoodoo.conf`.
 
 A headless server is the game run as a server only: no window, no graphics, no menus. It is meant for a PC or a rented Windows server that stays on, so there is always a room to join. It behaves like a dedicated server: no team slot, and the players in the lobby run the match.
 
