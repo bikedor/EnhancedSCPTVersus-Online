@@ -126,6 +126,14 @@ The pack includes the Xbox version of River Mall converted to PC. It appears in 
 - Everyone in the match needs the map files, host included. Only pick it when all players have this version of the pack.
 - Known: the outdoor ambience sound at one spot is missing, and the loading and briefing pictures are the regular River Mall ones.
 
+## Optional: silent mine fixes (test)
+
+`MapsXBOX.fixed.7z`, on the [latest release](https://github.com/bikedor/EnhancedSCPTVersus-Online/releases/latest) page under Assets, is a test build of the maps with fixes for silent mines, made by **neku**. It is optional and not part of the main pack.
+
+- Everyone in a match should use the same map files, the host included.
+- Back up your `Packages\MapsXBOX` folder first, then extract the archive and copy its map files into `Packages\MapsXBOX`, replacing the existing ones.
+- To go back, restore your backup or extract the main pack again.
+
 ## Antivirus
 
 Windows Defender (or other antivirus) may flag the patched exe, `dinput8.dll` or `dsound.dll` because they are modified or unsigned files. This is a false positive.
@@ -145,5 +153,6 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
 - Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Silent mine fixes (optional `MapsXBOX.fixed.7z`) by neku.
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
