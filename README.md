@@ -18,6 +18,8 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **Team changes show at once on a headless server**, even when switching quickly (before, this could end in "The game session is no longer available").
 - **Results page after a match**, and the **"Waiting for players" screen** when a match loads, on a headless server.
 - **Objectives no longer crash a headless server.** Starting on an objective used to crash the server and drop every player.
+- **No more black blink in the menus**, when a menu changes page or when you pick a profile.
+- **Steady 30 frames a second** (`MaxFPS=30` under `[Display]` in `System\pt_controller.ini`) instead of the game's own 30–31, and **headless servers update players 30 times a second** instead of 20.
 - **Lighter logging.** Log files are kept open instead of reopened for every line, which had slowed the game on older PCs.
 
 ## New in the December 10 update
