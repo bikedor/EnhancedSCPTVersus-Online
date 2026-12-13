@@ -16,6 +16,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 
 - **One more headless-server crash guarded:** a mercenary's gun laser could crash a server with no window, the same kind of crash as the chaff one. Found by scanning the game before it happened in a match.
 - **Checked for Windows 10.** Nothing in the pack needs Windows 11.
+- **Xbox River Mall's fans show at their real speed.** For players who joined a server they looked about 5 times slower than they really turn, while the server still hit at full speed (`FanSpeedFix=0` under `[Network]` turns the fix off).
 - **Controllers now work the menus:** right trigger = left click, left trigger = right click, D-pad = arrow keys, A = Enter, B = Escape, and either stick moves the pointer (`ControllerMenus=0` under `[Menus]` turns it off).
 - **Headless servers play like a hosted game.** The game's own scripts switch off the spy trap, the spy-trap mine, the maps' alarm lasers, the noise maker, the sticky camera's gas direction and the hack terminals' reopening on a server with no window. A patched script file in `Optional\Headless server` turns them back on, on the server PC only.
 
