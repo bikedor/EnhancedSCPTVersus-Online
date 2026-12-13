@@ -12,6 +12,16 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 13 update
+
+- **Mouse: the game's turn speed limit is removed.** The game cut off fast mouse movement at a fixed top speed ("the faster you move, the less it turns"), which also made the sensitivity settings seem to do nothing. The view now follows the mouse at any speed, so quick movements turn further than before and you may want a lower sensitivity. F12 > Mouse > Remove turn speed limit.
+- **Mouse: separate multipliers** for spy looking around, spy aiming the gun, mercenary looking around and mercenary scope (F12 > Mouse).
+- **Mercenary scope: up/down as fast as left/right.** The game turned left/right more than twice as fast there (`ScopeEqualAxes=0` under `[Mouse]` gives that back).
+- **Revenge on dedicated and headless servers:** `!revenge on` / `!revenge off` in the lobby chat. With Revenge on, a headless server plays the same map again with the teams swapped, then returns to the lobby.
+- **PlayStation 5 DualSense vibration**, on USB or Bluetooth.
+- **Spectating players can use the chat** (`SpectatorChat=0` under `[Server]` turns it off).
+- **Pack check fixed:** the previous build wrongly told everyone the server's pack was older.
+
 ## New in the December 12 update
 
 - **In-game settings panel (F12).** Press F12 anywhere in the game, or hold Back + Start on a controller. Pages for the controller (vibration, deadzones, a live stick test), look speed (separate for spy and mercenary), mouse, display and voice. Works with keyboard, controller or mouse; changes apply at once and are saved when it closes. F12 no longer quits the game (`Enabled=0` under `[Panel]` gives the key back).
@@ -54,7 +64,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **Server list auto refresh.**
 - **Login fix.** The ubi.com login timeout is 120 seconds instead of 10.
 - **In-game settings panel (new).** F12 opens controller, look, mouse, display and voice settings over the game, with a microphone on/off switch.
-- **Controller support.** Xbox, PlayStation and Nintendo Switch Pro controllers with the original Xbox button layout for spy and mercenary. Rumble on Xbox controllers and on the Switch Pro Controller over USB.
+- **Controller support.** Xbox, PlayStation and Nintendo Switch Pro controllers with the original Xbox button layout for spy and mercenary. Rumble on Xbox controllers, on the Switch Pro Controller over USB, and on the PlayStation 5 DualSense (USB or Bluetooth).
 - **Mouse fix for high polling rates.** Mice set to 500 Hz, 1000 Hz or higher used to barely move the view, and players had to turn their mouse down to 125 Hz. The game only used the last mouse report of each frame; the pack now adds them all up, so any polling rate works. No mouse software needed.
 - **Frame rate fix.** On many Windows 10 and 11 PCs the game ran at 21–22 frames a second instead of its intended 30–31. It now runs at 30–31 on every PC, so everyone in a match moves at the same rate.
 - **Lock-out timer.** When a spy trips an alarm that locks the objectives, a padlock and a countdown show how long they stay locked, for spies and mercenaries alike. A new feature in the style of Chaos Theory; the PC game only ever showed a text message.
@@ -96,6 +106,7 @@ A dedicated server is a room run by a PC that only hosts: it doesn't take a team
 | `!map krauser` | Changes the map. Part of a name is enough. |
 | `!mode neut` | Changes the mode: `ext`, `sabo` or `neut`. |
 | `!maps` | Lists the maps. |
+| `!revenge on` / `!revenge off` | Turns Revenge on or off (a rematch on the same map with the teams swapped). `!revenge` alone shows the setting. |
 | `!modes` | Lists the modes the current map has. |
 
 The server answers in chat as **Server**. The map and mode can only be changed in the lobby, before the match starts. Players press Ready in the lobby to start the match.
