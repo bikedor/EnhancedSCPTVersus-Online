@@ -21,6 +21,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **PlayStation 5 DualSense vibration**, on USB or Bluetooth.
 - **Spectating players can use the chat** (`SpectatorChat=0` under `[Server]` turns it off).
 - **Pack check fixed:** the previous build wrongly told everyone the server's pack was older.
+- **Higher refresh rate (test):** F12 > Display > Windows refresh rate opens full screen at your desktop's refresh rate (120 Hz, 144 Hz...), so the frame rate limit can go above 60. Restart the game after changing it. Off by default; above 30 frames a second is not tested in online matches.
 
 ## New in the December 12 update
 
