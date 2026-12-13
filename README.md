@@ -14,6 +14,12 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 
 ## New in the December 12 update
 
+- **In-game settings panel (F12).** Press F12 anywhere in the game, or hold Back + Start on a controller. Pages for the controller (vibration, deadzones, a live stick test), look speed (separate for spy and mercenary), mouse, display and voice. Works with keyboard, controller or mouse; changes apply at once and are saved when it closes. F12 no longer quits the game (`Enabled=0` under `[Panel]` gives the key back).
+- **Microphone on/off** on the panel's Voice page: off means nobody hears you, and you still hear everyone. MIC OFF shows in the corner while it is off.
+- **"F12: pack settings" note** on the game's menus (click it to open the panel), and a welcome box the first 3 starts.
+- **Frame rate limit can be changed in the panel.** Anything above 30 has **not been tested in online matches**; the panel warns about it.
+- **Pack check:** joining a server on a different pack build shows two lines in chat saying so (`PackCheck=0` under `[Network]` turns it off).
+- **Lock-out message to spies keeps working** while the host's game is minimised, while the host is dead or spectating, and on a headless server.
 - **One more headless-server crash guarded:** a mercenary's gun laser could crash a server with no window, the same kind of crash as the chaff one. Found by scanning the game before it happened in a match.
 - **Checked for Windows 10.** Nothing in the pack needs Windows 11.
 - **Xbox River Mall's fans show at their real speed.** For players who joined a server they looked about 5 times slower than they really turn, while the server still hit at full speed (`FanSpeedFix=0` under `[Network]` turns the fix off).
@@ -47,6 +53,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **Headless servers (new).** The game run with no window, for a server that stays on. See [Headless server](#headless-server).
 - **Server list auto refresh.**
 - **Login fix.** The ubi.com login timeout is 120 seconds instead of 10.
+- **In-game settings panel (new).** F12 opens controller, look, mouse, display and voice settings over the game, with a microphone on/off switch.
 - **Controller support.** Xbox, PlayStation and Nintendo Switch Pro controllers with the original Xbox button layout for spy and mercenary. Rumble on Xbox controllers and on the Switch Pro Controller over USB.
 - **Mouse fix for high polling rates.** Mice set to 500 Hz, 1000 Hz or higher used to barely move the view, and players had to turn their mouse down to 125 Hz. The game only used the last mouse report of each frame; the pack now adds them all up, so any polling rate works. No mouse software needed.
 - **Frame rate fix.** On many Windows 10 and 11 PCs the game ran at 21–22 frames a second instead of its intended 30–31. It now runs at 30–31 on every PC, so everyone in a match moves at the same rate.
