@@ -12,6 +12,11 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 14 (second) update
+
+- **`!resign` during a match.** Type it in chat and you are out for the rest of the round at once: you spectate instead of respawning, and nobody gets a kill or a score for it. If your team then has nobody left with lives, the round ends as the game always ends it. Works on any game hosted with this pack (the VPS, a dedicated room or a player's own game); only the host needs this version.
+- **Spectator chat.** While you spectate, the latest chat lines show on the left of the screen for 15 seconds, so you can read replies (before, a spectator saw nobody's replies). F12 > Display > Spectator chat (`SpectatorChatOverlay=0` under `[Display]` turns it off). Needed on the spectating player's PC.
+
 ## New in the December 14 update
 
 - **neku's silent mine fixes are now in the main pack.** The maps include his fixes for silent mines on Federal Bank, Deftech Belew, Cinema, Krauser Lab, River Mall, Mount Hospital, Museum, Schermerhorn, Vertigo Plaza and Warehouse. Before, they were a separate test download.
@@ -122,6 +127,7 @@ A dedicated server is a room run by a PC that only hosts: it doesn't take a team
 | `!maps` | Lists the maps. |
 | `!revenge on` / `!revenge off` | Turns Revenge on or off (a rematch on the same map with the teams swapped). `!revenge` alone shows the setting. |
 | `!modes` | Lists the modes the current map has. |
+| `!resign` | During a match, on any game hosted with this pack: you are out for the rest of the round (no kill or score for anyone). |
 
 The server answers in chat as **Server**. The map and mode can only be changed in the lobby, before the match starts. Players press Ready in the lobby to start the match.
 
