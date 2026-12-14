@@ -12,6 +12,11 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 13 (second) update
+
+- **Knockout countdown.** While you are knocked out (jumped on, gassed by a sticky camera or a gas grenade, shocked, knocked out in a grab), a box below the middle of the screen counts down the seconds until you get up (10 seconds), as Chaos Theory shows. It goes away if a teammate revives you. F12 > Display > Knockout countdown (`KOTimer=0` under `[Display]` turns it off).
+- **Sticky camera sound.** The camera's turning noise was played at half volume from where the camera is, while the game hears from your character, so it was faint or silent unless the camera was close. Spies now hear their own camera at full strength wherever it is, and mercenaries hear a spy's camera louder and from further away (200% by default, 100% = as the game shipped, up to 300%). F12 > **Sound** (the tab was called Voice); `StickyCamSpy` and `StickyCamMerc` under `[Sound]`. Only changes what you hear on your own PC.
+
 ## New in the December 13 update
 
 - **Mouse: the game's turn speed limit is removed.** The game cut off fast mouse movement at a fixed top speed ("the faster you move, the less it turns"), which also made the sensitivity settings seem to do nothing. The view now follows the mouse at any speed, so quick movements turn further than before and you may want a lower sensitivity. F12 > Mouse > Remove turn speed limit.
@@ -64,10 +69,12 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 - **Headless servers (new).** The game run with no window, for a server that stays on. See [Headless server](#headless-server).
 - **Server list auto refresh.**
 - **Login fix.** The ubi.com login timeout is 120 seconds instead of 10.
-- **In-game settings panel (new).** F12 opens controller, look, mouse, display and voice settings over the game, with a microphone on/off switch.
+- **In-game settings panel (new).** F12 opens controller, look, mouse, display and sound settings over the game, with a microphone on/off switch.
 - **Controller support.** Xbox, PlayStation and Nintendo Switch Pro controllers with the original Xbox button layout for spy and mercenary. Rumble on Xbox controllers, on the Switch Pro Controller over USB, and on the PlayStation 5 DualSense (USB or Bluetooth).
 - **Mouse fix for high polling rates.** Mice set to 500 Hz, 1000 Hz or higher used to barely move the view, and players had to turn their mouse down to 125 Hz. The game only used the last mouse report of each frame; the pack now adds them all up, so any polling rate works. No mouse software needed.
 - **Frame rate fix.** On many Windows 10 and 11 PCs the game ran at 21–22 frames a second instead of its intended 30–31. It now runs at 30–31 on every PC, so everyone in a match moves at the same rate.
+- **Knockout countdown (new).** While you are knocked out, a countdown shows the seconds until you get up.
+- **Sticky camera sound (fixed).** Spies hear their own camera wherever it is, and mercenaries can hear a spy's camera turning.
 - **Lock-out timer.** When a spy trips an alarm that locks the objectives, a padlock and a countdown show how long they stay locked, for spies and mercenaries alike. A new feature in the style of Chaos Theory; the PC game only ever showed a text message.
 - **Widescreen 3D view.** On a 16:9 screen the game world used to be a 4:3 picture stretched sideways, so spies and mercenaries looked about a third too wide. Everything now keeps its proper 4:3 proportions, and you see a little more at the left and right instead.
 - **Motion tracking on widescreen (fixed).** The mercenary's motion-tracking boxes show the moving player at his true place and shape, with the brackets on the box.
@@ -183,7 +190,7 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Based on [Joshhhuaaa / Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus).
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
-- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - Silent mine fixes (optional `MapsXBOX.fixed.7z`) by neku.
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
