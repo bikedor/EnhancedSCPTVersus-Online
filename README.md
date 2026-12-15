@@ -14,6 +14,9 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 
 ## New in the December 15 update
 
+- **Fixed in the second December 15 build: aiming felt inverted in the mercenary's scope while holding breath.** The first December 15 build caused it; please update if you have that one.
+- **Reset to defaults in the F12 panel.** Every page ends with Reset this page and Reset ALL pages.
+- **Mercenary scope: hold-breath sensitivity.** A look multiplier for while you hold your breath in the scope, for the mouse and the right stick (F12 > Mouse).
 - **Tazejump, from the Xbox Live update.** A mercenary who stands up after a knockout, or is hit by the sticky shocker, is electrified. While he is, and for 2.5 seconds after, a spy who jumps, falls or roll-drops on him is blasted back and dies, and a spy cannot strike or grab him. This stops the double jump and the shock-then-jump combo, as on Xbox. On by default; `!tazejump off` / `!tazejump on` in the lobby chat. The host or server decides it, so the host or server needs this version.
 - **`!stuck`.** Stuck inside an object (a flaw of the original game)? Type `!stuck` in match chat and stay still: after 5 seconds you are moved back to your team's spawn, with health, lives, ammo and gadgets unchanged. Cancelled if you move or are hit; once a minute per player; announced in chat. Only the host or server needs this version.
 - **Sound going silent.** The game could lose all sound for the rest of a session at a map load, after it had been in the background. Its sound system is now protected from that. This fix is new.
