@@ -12,6 +12,14 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 15 update
+
+- **Tazejump, from the Xbox Live update.** A mercenary who stands up after a knockout, or is hit by the sticky shocker, is electrified. While he is, and for 2.5 seconds after, a spy who jumps, falls or roll-drops on him is blasted back and dies, and a spy cannot strike or grab him. This stops the double jump and the shock-then-jump combo, as on Xbox. On by default; `!tazejump off` / `!tazejump on` in the lobby chat. The host or server decides it, so the host or server needs this version.
+- **`!stuck`.** Stuck inside an object (a flaw of the original game)? Type `!stuck` in match chat and stay still: after 5 seconds you are moved back to your team's spawn, with health, lives, ammo and gadgets unchanged. Cancelled if you move or are hit; once a minute per player; announced in chat. Only the host or server needs this version.
+- **Sound going silent.** The game could lose all sound for the rest of a session at a map load, after it had been in the background. Its sound system is now protected from that. This fix is new.
+- **Smoother mercenary recoil.** Each shot's kick now glides back as on Xbox instead of snapping back in one frame, which looked like signs and posters flickering. Only the view changes; where the shots go is the same.
+- **Mercenary look clutch (controller).** Hold LB / L1 and the right stick turns 1.5 times as fast. Adjustable on the F12 Look page.
+
 ## New in the December 14 (second) update
 
 - **`!resign` during a match.** Type it in chat and you are out for the rest of the round at once: you spectate instead of respawning, and nobody gets a kill or a score for it. If your team then has nobody left with lives, the round ends as the game always ends it. Works on any game hosted with this pack (the VPS, a dedicated room or a player's own game); only the host needs this version.
@@ -128,6 +136,8 @@ A dedicated server is a room run by a PC that only hosts: it doesn't take a team
 | `!revenge on` / `!revenge off` | Turns Revenge on or off (a rematch on the same map with the teams swapped). `!revenge` alone shows the setting. |
 | `!modes` | Lists the modes the current map has. |
 | `!resign` | During a match, on any game hosted with this pack: you are out for the rest of the round (no kill or score for anyone). |
+| `!stuck` | During a match, on any game hosted with this pack: stay still for 5 seconds and you are moved back to your team's spawn. |
+| `!tazejump on` / `!tazejump off` | In the lobby, on any game hosted with this pack: the Xbox update's drop-attack protection. |
 
 The server answers in chat as **Server**. The map and mode can only be changed in the lobby, before the match starts. Players press Ready in the lobby to start the match.
 
@@ -201,7 +211,7 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Based on [Joshhhuaaa / Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus).
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
-- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, !resign, spectator chat, tazejump, !stuck, smooth mercenary recoil, the sound protection, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - Silent mine fixes in the maps by neku.
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
