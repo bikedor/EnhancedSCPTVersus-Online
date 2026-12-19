@@ -12,10 +12,11 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
-## New in the December 19 update (build 123)
+## New in the December 19 update (build 125)
 
 Everyone needs this version, the host and servers included: it adds two maps, and the VPS server runs it too.
 
+- **Fixed in the second December 19 build (build 125): your own sticky camera was faint when shot far away**, above all on a joined game. Walls between you and the camera muffled its turning noise, and on a joined PC the camera wasn't always recognised as yours. Now it goes by the camera you are looking through, and walls no longer muffle your own camera. If you have the first December 19 download, please update.
 - **Two maps from PS2 Chaos Theory: Station and Orphanage**, each in its own slot in the map list, with the PS2 layouts, objectives, lighting, props, sounds and loading screens. On Orphanage, room alarms lock that room's terminals, tubes and bomb sites, as on PS2. On dedicated servers: `!map station` and `!map orphanage`.
 - **PS2 last-objective music on these two maps**: the Chaos Theory songs for Sabotage, Extraction (one for spies, one for mercenaries) and Neutralization. The 12 Pandora Tomorrow maps keep their own music.
 - **Network speed for 2v2.** The game's network limits were set for 2004 connections: a player hosting from his own game could send about 7,000 bytes a second in total, shared by every joined player, and a dedicated server about 8,000 for everyone. Now 45,000 for a player host, 60,000 for a dedicated server and 20,000 for a joined player, and the game only starts slowing down above 0.4 s ping (was 0.2 s). Dedicated servers and player hosts send 60 updates a second, so shots, tracers and events arrive sooner. The values are in `System\Default.ini`; if you keep your own Default.ini, run `Optional\Netcode settings\Apply netcode settings.bat` from your System folder (instructions in the pack readme).
