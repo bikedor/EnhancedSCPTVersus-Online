@@ -6,11 +6,26 @@ Joshhhuaaa's [Enhanced SCPT Versus 1.4](https://github.com/Joshhhuaaa/EnhancedSC
 
 Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to play online, plus the quality-of-life additions below.
 
-**Everything is in one download.** The pack is the full game, already set up for the revival server, with dedicated and headless servers, the mouse fix, the widescreen fixes, the Xbox River Mall map and neku's silent mine fixes included. Extract it and play; there is nothing else to install or patch.
+**Everything is in one download.** The pack is the full game, already set up for the revival server, with dedicated and headless servers, the mouse fix, the widescreen fixes, the Xbox River Mall map, neku's silent mine fixes and the PS2 Chaos Theory maps Station and Orphanage included. Extract it and play; there is nothing else to install or patch.
 
 **[Download the latest release](https://github.com/bikedor/EnhancedSCPTVersus-Online/releases/latest)** — the release page has the full guide: hosting, dedicated servers, controller settings, troubleshooting and known issues.
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
+
+## New in the December 19 update (build 123)
+
+Everyone needs this version, the host and servers included: it adds two maps, and the VPS server runs it too.
+
+- **Two maps from PS2 Chaos Theory: Station and Orphanage**, each in its own slot in the map list, with the PS2 layouts, objectives, lighting, props, sounds and loading screens. On Orphanage, room alarms lock that room's terminals, tubes and bomb sites, as on PS2. On dedicated servers: `!map station` and `!map orphanage`.
+- **PS2 last-objective music on these two maps**: the Chaos Theory songs for Sabotage, Extraction (one for spies, one for mercenaries) and Neutralization. The 12 Pandora Tomorrow maps keep their own music.
+- **Network speed for 2v2.** The game's network limits were set for 2004 connections: a player hosting from his own game could send about 7,000 bytes a second in total, shared by every joined player, and a dedicated server about 8,000 for everyone. Now 45,000 for a player host, 60,000 for a dedicated server and 20,000 for a joined player, and the game only starts slowing down above 0.4 s ping (was 0.2 s). Dedicated servers and player hosts send 60 updates a second, so shots, tracers and events arrive sooner. The values are in `System\Default.ini`; if you keep your own Default.ini, run `Optional\Netcode settings\Apply netcode settings.bat` from your System folder (instructions in the pack readme).
+- **Dedicated (headless) servers show bullet holes and shocker sparks again.** The server took every map for the game's start-up Entry map and never made the object that sends impacts to players, so hits did damage but left no mark. Player-hosted games were never affected.
+- **Running jumps no longer snap a joined player back** after landing, and joined players no longer fall behind when the host runs at a high frame rate.
+- **Terminal lights on Station and Orphanage:** joined players now see the same green (free) and red (locked) as the host.
+- **High frame rates (up to 120):** ladder and pole slides, vaults and climbing, and the mercenary scope sway work as at 30. Joined players can now reach 120 too.
+- **HUD:** several objective timers stack in a straight column as on PS2 Chaos Theory; on widescreen the radar sits at the screen edge.
+- **Updating keeps your saved login.** The pack no longer includes `System\UbiAccounts.ini`, so copying a new version over your game doesn't wipe your account and password. A new install makes the file when you first log in.
+- `pt_controller.log` gets one "net probe" line every 10 seconds while you are connected (network budget, ping, bytes sent), to help tune the network values. `NetProbe=0` under `[Debug]` turns it off.
 
 ## New in the December 15 update
 
