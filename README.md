@@ -231,5 +231,6 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
 - Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, !resign, spectator chat, tazejump, !stuck, smooth mercenary recoil, the sound protection, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - Silent mine fixes in the maps by neku.
+- Station and Orphanage PC ports from PS2 Splinter Cell Chaos Theory by Dorian_D, with the PS2-version map files of **johnpork** ([@Lumbridge](https://github.com/Lumbridge), creator of the SCCT Map Manager) as reference. See also his work on the Chaos Theory decompilation: [OpenSCCT / scct-decomp](https://github.com/OpenSCCT/scct-decomp).
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
