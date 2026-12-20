@@ -21,7 +21,7 @@ Everyone needs this version, the host and servers included: the mercenary spawn 
 - **Drops and falls of joined players.** Letting go of a ledge, long drops and walking off an edge no longer end with the player pulled back or yanked in mid-air.
 - **Wall mines are heard, and sit close to the wall.** Mines placed low or at a shallow angle could end up inside the wall, silent and with no laser beam. They are now placed 2 units out from the wall, as the game does for spy traps, and a sound inside a wall is heard muffled instead of not at all.
 - **Hosting while alt-tabbed:** lockout countdowns stay right for joined players, and joining such a host is quick again.
-- **Port check in the room chat.** When you host a room, a line in your room chat tells you whether players can join you directly (UDP 8888 open) or go through the relay.
+
 
 ## New in the December 19 update (build 125)
 
