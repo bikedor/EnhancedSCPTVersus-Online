@@ -12,6 +12,17 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 20 update (build 139)
+
+Everyone needs this version, the host and servers included: the mercenary spawn and wall mine fixes run on each player's PC, the rest on whoever hosts, and the VPS server runs it too.
+
+- **Mercenary spawns face the right way.** A joined mercenary sometimes started a round, or came back after dying, facing a wall or the way he was looking when he died. He now faces the way his spawn point does. On Station the four mercenary spawn points face the shutters.
+- **Soft landings make no noise, as on PS2.** A spy who presses crouch as he lands no longer gives the mercenaries a sound arrow on the reticle. A normal landing still shows it.
+- **Drops and falls of joined players.** Letting go of a ledge, long drops and walking off an edge no longer end with the player pulled back or yanked in mid-air.
+- **Wall mines are heard, and sit close to the wall.** Mines placed low or at a shallow angle could end up inside the wall, silent and with no laser beam. They are now placed 2 units out from the wall, as the game does for spy traps, and a sound inside a wall is heard muffled instead of not at all.
+- **Hosting while alt-tabbed:** lockout countdowns stay right for joined players, and joining such a host is quick again.
+- **Port check in the room chat.** When you host a room, a line in your room chat tells you whether players can join you directly (UDP 8888 open) or go through the relay.
+
 ## New in the December 19 update (build 125)
 
 Everyone needs this version, the host and servers included: it adds two maps, and the VPS server runs it too.
