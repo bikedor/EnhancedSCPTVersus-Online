@@ -12,9 +12,20 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 21 update (build 144)
+
+Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). **Server owners:** update the server's `dinput8.dll` too. Two of these fixes run on the server.
+
+- **Alt-tab crash fixed.** Since build 141 the game closed when you alt-tabbed, in the lobby or in a match, once the gadget menu's PlayStation or Switch button pictures had been loaded. They are now let go after every frame.
+- **River Mall spy spawn rubber-banding fixed.** Spies were pulled back again and again at the low duct openings (and other tight spots). The server's copy of a crouched spy was sometimes left standing, after a roll for example, and did not fit through. The host or server now crouches its copy when the spy has been crouched for a third of a second (`StanceFix` under `[Server]`; the host's setting counts).
+- **"Security failure" on dedicated (headless) servers.** Mercenaries never got the message when a spy chaffed or shocked a camera, laser or motion sensor. The server now sends it (`SecurityFailureFix` under `[Server]`).
+- **PT Crash Analyzer.** If the game crashes, double-click `System\PT Crash Analyzer.exe`. It reads the logs and opens `pt_crash_report.txt`: which crashes happened, where, what they most likely mean, and what the game was doing just before. Send that report with `System\pt_crash.log`.
+
+Thanks to dor-test and linebacker for testing these.
+
 ## New in the December 20 second update (build 141)
 
-Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). The new features run on your own PC only.
+The new features in this one run on your own PC only.
 
 - **Gadget menu for controllers, from the Xbox version.** Hold the left stick in (L3) and your four gadgets appear round the face buttons, each with its name. Press a face button to pick that gadget; letting go of the stick closes the menu. Spies get the green menu, mercenaries the amber one. It is the game's own Xbox menu: the PC version still had it but never showed it. On a wide screen it stays in the middle, as on a 4:3 screen. Keyboard and mouse play is unchanged. F12 > Controller > Gadget menu (hold L3), or `GadgetMenu` under `[Gameplay]`.
 - **Button pictures that match your controller.** Xbox controllers show A B X Y. PlayStation controllers show the original PS2 Chaos Theory buttons (triangle, circle, cross, square), taken from the PS2 game itself. The Switch Pro Controller shows the Switch letters, each on the slot its button picks. F12 > Controller > Gadget menu buttons (`GadgetMenuButtons` under `[Gameplay]`): 0 = match the controller, 1 = Xbox, 2 = PlayStation, 3 = Nintendo Switch. A PlayStation controller that Windows sees as an Xbox one (through Steam or DS4Windows) shows A B X Y; set it to 2 for the PlayStation buttons.
@@ -198,7 +209,7 @@ A headless server is the game run as a server only: no window, no graphics, no m
 - **Firewall:** allow the game on both Private and Public networks on the server PC. The game's port is UDP 8888.
 - **Logs:** `System\pt_controller.log` and `System\pt_server.log`.
 
-Headless servers are new and have been tested with 2 players over several rounds. Reports are welcome, with the logs and `System\pt_crash.log`.
+Headless servers are new and have been tested with 2 players over several rounds. Reports are welcome, with the logs, `System\pt_crash.log` and the report from `System\PT Crash Analyzer.exe`.
 
 ## Mouse
 
