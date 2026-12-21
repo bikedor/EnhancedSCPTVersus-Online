@@ -14,7 +14,7 @@ Work in progress. Online play is much more reliable than in earlier builds, but 
 
 ## New in the December 21 update (build 144)
 
-Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). **Server owners:** update the server's `dinput8.dll` too. Two of these fixes run on the server.
+Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). **Already have the pack?** Use the small update zip (see Quick start): it keeps your key bindings and settings. **Server owners:** update the server's `dinput8.dll` too. Two of these fixes run on the server.
 
 - **Alt-tab crash fixed.** Since build 141 the game closed when you alt-tabbed, in the lobby or in a match, once the gadget menu's PlayStation or Switch button pictures had been loaded. They are now let go after every frame.
 - **River Mall spy spawn rubber-banding fixed.** Spies were pulled back again and again at the low duct openings (and other tight spots). The server's copy of a crouched spy was sometimes left standing, after a roll for example, and did not fit through. The host or server now crouches its copy when the spy has been crouched for a third of a second (`StanceFix` under `[Server]`; the host's setting counts).
@@ -168,7 +168,7 @@ Everyone needs this version, the host and servers included: it adds two maps, an
 
 **Stuck at the CD key screen?** Close the game, run the exe as administrator, and type any random letters as the key. This has worked for the players who hit it, and it only needs doing once.
 
-**Updating from an earlier pack?** Download the new pack and extract it to a new folder, or over your old one. Everyone playing together should be on the same version.
+**Updating from an earlier pack?** If your pack is from December 18 or later, download the small **update zip** (`Enhanced_SCPT_Versus_1.4_Update_2026-12-21.zip`) from the release page and extract it over your game folder. It only replaces `System\dinput8.dll` and the readme and adds the crash analyzer, so your key bindings, controller buttons and other settings stay as they are. With an older pack, download the full pack and extract it to a new folder. Everyone playing together should be on the same version.
 
 ## Dedicated servers
 
