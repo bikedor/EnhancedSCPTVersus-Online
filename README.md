@@ -12,6 +12,14 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 20 second update (build 141)
+
+Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). The new features run on your own PC only.
+
+- **Gadget menu for controllers, from the Xbox version.** Hold the left stick in (L3) and your four gadgets appear round the face buttons, each with its name. Press a face button to pick that gadget; letting go of the stick closes the menu. Spies get the green menu, mercenaries the amber one. It is the game's own Xbox menu: the PC version still had it but never showed it. On a wide screen it stays in the middle, as on a 4:3 screen. Keyboard and mouse play is unchanged. F12 > Controller > Gadget menu (hold L3), or `GadgetMenu` under `[Gameplay]`.
+- **Button pictures that match your controller.** Xbox controllers show A B X Y. PlayStation controllers show the original PS2 Chaos Theory buttons (triangle, circle, cross, square), taken from the PS2 game itself. The Switch Pro Controller shows the Switch letters, each on the slot its button picks. F12 > Controller > Gadget menu buttons (`GadgetMenuButtons` under `[Gameplay]`): 0 = match the controller, 1 = Xbox, 2 = PlayStation, 3 = Nintendo Switch. A PlayStation controller that Windows sees as an Xbox one (through Steam or DS4Windows) shows A B X Y; set it to 2 for the PlayStation buttons.
+- **Shocker roll fixed.** A spy who started a roll, took out the shocker and put it away again rolled on his own the moment it was away. Thanks to Wicked for finding it.
+
 ## New in the December 20 update (build 139)
 
 Everyone needs this version, the host and servers included: the mercenary spawn and wall mine fixes run on each player's PC, the rest on whoever hosts, and the VPS server runs it too.
@@ -119,6 +127,7 @@ Everyone needs this version, the host and servers included: it adds two maps, an
 - **Login fix.** The ubi.com login timeout is 120 seconds instead of 10.
 - **In-game settings panel (new).** F12 opens controller, look, mouse, display and sound settings over the game, with a microphone on/off switch.
 - **Controller support.** Xbox, PlayStation and Nintendo Switch Pro controllers with the original Xbox button layout for spy and mercenary. Rumble on Xbox controllers, on the Switch Pro Controller over USB, and on the PlayStation 5 DualSense (USB or Bluetooth).
+- **Gadget menu on L3 (new).** The Xbox version's gadget menu, with button pictures for Xbox, PlayStation (the original PS2 Chaos Theory buttons) and Switch Pro controllers.
 - **Mouse fix for high polling rates.** Mice set to 500 Hz, 1000 Hz or higher used to barely move the view, and players had to turn their mouse down to 125 Hz. The game only used the last mouse report of each frame; the pack now adds them all up, so any polling rate works. No mouse software needed.
 - **Frame rate fix.** On many Windows 10 and 11 PCs the game ran at 21–22 frames a second instead of its intended 30–31. It now runs at 30–31 on every PC, so everyone in a match moves at the same rate.
 - **Knockout countdown (new).** While you are knocked out, a countdown shows the seconds until you get up.
@@ -241,7 +250,7 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Based on [Joshhhuaaa / Enhanced SCPT Versus](https://github.com/Joshhhuaaa/EnhancedSCPTVersus).
 - Online protocol work is built on reverse engineering of the ubi.com system by Michał Kapała.
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
-- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, !resign, spectator chat, tazejump, !stuck, smooth mercenary recoil, the sound protection, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
+- Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, !resign, spectator chat, tazejump, !stuck, smooth mercenary recoil, the sound protection, the controller gadget menu and its button pictures, the shocker roll fix, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - Silent mine fixes in the maps by neku.
 - Station and Orphanage PC ports from PS2 Splinter Cell Chaos Theory by Dorian_D, with the PS2-version map files of **johnpork** ([@Lumbridge](https://github.com/Lumbridge), creator of the SCCT Map Manager) as reference. See also his work on the Chaos Theory decompilation: [OpenSCCT / scct-decomp](https://github.com/OpenSCCT/scct-decomp).
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
