@@ -12,13 +12,18 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
-## New in the December 21 update (build 144)
+## New in the December 21 update (build 152)
 
-Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). **Already have the pack?** Use the small update zip (see Quick start): it keeps your key bindings and settings. **Server owners:** update the server's `dinput8.dll` too. Two of these fixes run on the server.
+Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). **Already have the pack?** Use the small update zip (see Quick start): it keeps your key bindings and settings. **Server owners:** update the server's `dinput8.dll` too. Four of these fixes run on the server.
 
 - **Alt-tab crash fixed.** Since build 141 the game closed when you alt-tabbed, in the lobby or in a match, once the gadget menu's PlayStation or Switch button pictures had been loaded. They are now let go after every frame.
+- **Freeze when leaving a lobby fixed.** The server list's automatic refresh could run while the online menu was still opening, and the game could hang. It now waits until the page has been on screen for 4 seconds. If the game ever hangs, wait 25 seconds before closing it: where it hangs is now written to `System\pt_controller.log` (lines starting `freeze:`).
 - **River Mall spy spawn rubber-banding fixed.** Spies were pulled back again and again at the low duct openings (and other tight spots). The server's copy of a crouched spy was sometimes left standing, after a roll for example, and did not fit through. The host or server now crouches its copy when the spy has been crouched for a third of a second (`StanceFix` under `[Server]`; the host's setting counts).
+- **Brushing past another player: the yank back is hopefully fixed.** When a charge missed by a hair, or two players bumped shoulders, the server's copies touched although nobody saw it, and one of them was pulled back a moment later. The host or server now follows each player's own position for a second after such a bump; walls still stop him (`BumpFollow` under `[Server]`; the host's setting counts). It works in our simulations but hasn't come up in a real match yet, so more games will give us the data. If you still get yanked back, please tell us. Thanks to Wicked for reporting it.
+- **Killed during a knockback, you fall where you were killed.** A player shot dead while a charge threw him back jumped back to where he was hit, and only then fell (`DeathInPlace` under `[Movement]`; runs on the server and on every PC).
+- **Auto snap can be switched off.** The PC game drifts your aim toward a moving enemy near the crosshair while you turn, and swings a spy round to the nearest visible mercenary as he raises his gun, but it never had the PS2 menu's "Snap Enemy" switch. F12 > Look or F12 > Mouse > Auto snap to enemy (`AutoSnap` under `[Gameplay]`). It is on, as the game ships, unless you change it, and only affects your own aim. Thanks to (ghost writer) for the idea.
 - **"Security failure" on dedicated (headless) servers.** Mercenaries never got the message when a spy chaffed or shocked a camera, laser or motion sensor. The server now sends it (`SecurityFailureFix` under `[Server]`).
+- **Detailed log, on for everyone.** If something odd happens in a game, Dorian_D may ask for your `System\pt_controller.log` (close the game, then send that file). It notes movement, network and game events with the player names in the match and server addresses. It does not hold passwords or what people say in chat, and it is never sent by itself: it stays on your PC unless you send it. At 8 MB it is renamed to `pt_controller.old.log` and a new one is started. `DetailLog=0` under `[Debug]` in `System\pt_controller.ini` turns it off.
 - **PT Crash Analyzer.** If the game crashes, double-click `System\PT Crash Analyzer.exe`. It reads the logs and opens `pt_crash_report.txt`: which crashes happened, where, what they most likely mean, and what the game was doing just before. Send that report with `System\pt_crash.log`.
 
 Thanks to dor-test and linebacker for testing these.
@@ -168,7 +173,7 @@ Everyone needs this version, the host and servers included: it adds two maps, an
 
 **Stuck at the CD key screen?** Close the game, run the exe as administrator, and type any random letters as the key. This has worked for the players who hit it, and it only needs doing once.
 
-**Updating from an earlier pack?** If your pack is from December 18 or later, download the small **update zip** (`Enhanced_SCPT_Versus_1.4_Update_2026-12-21.zip`) from the release page and extract it over your game folder. It only replaces `System\dinput8.dll` and the readme and adds the crash analyzer, so your key bindings, controller buttons and other settings stay as they are. With an older pack, download the full pack and extract it to a new folder. Everyone playing together should be on the same version.
+**Updating from an earlier pack?** If your pack is from December 18 or later, download the small **update zip** (`Enhanced_SCPT_Versus_1.4_Update_2026-12-21h.zip`) from the release page and extract it over your game folder. It only replaces `System\dinput8.dll` and the readme and adds the crash analyzer, so your key bindings, controller buttons and other settings stay as they are. With an older pack, download the full pack and extract it to a new folder. Everyone playing together should be on the same version.
 
 ## Dedicated servers
 
