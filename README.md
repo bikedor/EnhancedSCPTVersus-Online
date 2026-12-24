@@ -6,15 +6,38 @@ Joshhhuaaa's [Enhanced SCPT Versus 1.4](https://github.com/Joshhhuaaa/EnhancedSC
 
 Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to play online, plus the quality-of-life additions below.
 
-**Everything is in one download.** The pack is the full game, already set up for the revival server, with dedicated and headless servers, the mouse fix, the widescreen fixes, the Xbox River Mall map, neku's silent mine fixes and the PS2 Chaos Theory maps Station and Orphanage included. Extract it and play; there is nothing else to install or patch.
+**Everything is in one download.** The pack is the full game, already set up for the revival server, with dedicated and headless servers, the mouse fix, the widescreen fixes, the Xbox River Mall map, neku's silent mine fixes the PS2 Chaos Theory maps Station, Orphanage, Factory and Missile Strike and the unofficial map Death Valley included. Extract it and play; there is nothing else to install or patch.
 
 **[Download the latest release](https://github.com/bikedor/EnhancedSCPTVersus-Online/releases/latest)** — the release page has the full guide: hosting, dedicated servers, controller settings, troubleshooting and known issues.
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
+## New in the December 24 update (build 164)
+
+Please update so that everyone stays on the same build. It has three new maps and newer files for Station and Orphanage, and a player whose map files differ from the server's cannot load that map. **Already have the pack?** Use the update zip (see Quick start): it keeps your key bindings and settings. **Server owners:** update the server's `dinput8.dll` and map files too.
+
+- **Three new maps.** **Factory** and **Missile Strike** from PS2 Chaos Theory, in all three modes: the PS2 layout, objectives, doors, lasers, cameras, lighting, sounds and last-objective music. Thanks to johnpork for the PS2 map files. **Death Valley**, an unofficial Pandora Tomorrow map from the game's own days (Extraction only), found by (ghost writer) and passed on by neku. Dedicated servers: `!map factory`, `!map missile`, `!map valley`.
+- **Station and Orphanage.** Simpler collision shapes on props (less snagging), props now show in thermal and electric vision, and many small fixes.
+- **No more "Run as administrator" for the CD key.** The game saved the key where only an administrator may write, so for everybody else it asked again and again. It is now saved for your own Windows user, and a key saved earlier as administrator is taken over.
+- **New voice chat.** Clearer sound, soft speech gets through, and it adapts to each player's connection. Players on an older build still hear you with the old sound.
+- **Keys for each side** (asked for by neku). F12 > Mouse/Keys > Separate spy/merc keys: the game's Keyboard page gets the tabs SPY KEYS and MERC KEYS, and the right list is used by itself when you change sides.
+- **The controller is safe from the Keyboard page.** Changing keys in the game's options no longer breaks controller buttons, and key lists damaged that way repair themselves.
+- **Controller look sensitivity** in F12 > Controller. The game's mouse sensitivity no longer changes it.
+- **Burst fire on X / Square / Y** can be switched off in F12 > Buttons, so the button only reloads.
+- **The mercenary's flashlight no longer shines through thin walls and doors.** Props lit at a shallow angle can look a little darker than before, and a player standing right behind a thin wall can still catch a faint light. If the light looks wrong on your PC, set `LightThroughWalls=1` under `[Display]` in `System\pt_controller.ini` and tell us.
+- **Use / Leave prompt and the mercenary's mine menu** (found by neku). An earlier wheel scroll or the flashlight button no longer moves the selection by itself, and W/S work at every walking speed.
+- **Scoreboard.** F11, or hold Back on a controller, shows every player's lives and objectives or kills. F12 > Stats can also show frame rate, ping and network numbers.
+- **Dedicated (headless) servers.** Tazejump protection now works fully, Revenge rematches start as fast as normal matches, and the "objectives locked" countdown starts over when the alarm goes off again. Voice in the lobby room now reaches both teams right after a server start: `Start headless server.bat` has a new start line, so server owners should replace theirs with the one in this pack.
+- **Smaller fixes.** Marker texts such as "Access denied" no longer tear apart; the hologram beam on River Mall no longer runs too fast above 30 frames a second; the laser beam picture no longer spills a faint square; Xbox River Mall's spy spawn and vents are quieter; the lock-out timer shows on the spy tutorial.
+
+## New in the December 22 update (build 153)
+
+- **Pulled back during a knockback or a climb.** If you were shot while a charge was throwing you back, and lived, the server could pull you back to where the charge hit you and play the whole knockback again, while on your own screen you were already up. So you could be shot in a place you were not in. Climbing over something had the same problem when you were hit or switched your vision mode on the way. The server and the other players' PCs played your last actions a second time; now only the new one is played (`ReplayFix` under `[Movement]`; runs on the server and on every PC). Found in the logs of a 2v2 on December 21 and tested in our simulations; if you still get pulled back, please send your log. Thanks to Wicked for reporting it, and to KnockedRiver, BlackNight and TallyWhacker for their logs.
+- **Server log.** A dedicated server that stayed up for several maps wrote the same lines over and over and filled its log in about ten minutes. Fixed.
+
 ## New in the December 21 update (build 152)
 
-Please update so that everyone stays on the same build (joining a server on a different build shows a pack-check note in chat). **Already have the pack?** Use the small update zip (see Quick start): it keeps your key bindings and settings. **Server owners:** update the server's `dinput8.dll` too. Four of these fixes run on the server.
+Four of these fixes run on the server.
 
 - **Alt-tab crash fixed.** Since build 141 the game closed when you alt-tabbed, in the lobby or in a match, once the gadget menu's PlayStation or Switch button pictures had been loaded. They are now let go after every frame.
 - **Freeze when leaving a lobby fixed.** The server list's automatic refresh could run while the online menu was still opening, and the game could hang. It now waits until the page has been on screen for 4 seconds. If the game ever hangs, wait 25 seconds before closing it: where it hangs is now written to `System\pt_controller.log` (lines starting `freeze:`).
@@ -165,7 +188,7 @@ Everyone needs this version, the host and servers included: it adds two maps, an
 ## Quick start
 
 1. Download the pack from the [latest release](https://github.com/bikedor/EnhancedSCPTVersus-Online/releases/latest) and extract the `Enhanced SCPT Versus 1.4` folder anywhere, for example `C:\Games`. Avoid `C:\Program Files`.
-2. In the `System` folder, open `shadowstrike_static_retail.exe`. For the very first start, right-click it and choose **Run as administrator**.
+2. In the `System` folder, open `shadowstrike_static_retail.exe`. You do not need to run it as administrator.
 3. Allow the Windows firewall exception on **both Private and Public** networks.
 4. If the game asks for a CD key, type any random letters and continue.
 5. Create a profile when prompted. If the Spy tutorial starts, press Escape and leave it from the in-game menu.
@@ -173,7 +196,7 @@ Everyone needs this version, the host and servers included: it adds two maps, an
 
 **Stuck at the CD key screen?** Close the game, run the exe as administrator, and type any random letters as the key. This has worked for the players who hit it, and it only needs doing once.
 
-**Updating from an earlier pack?** If your pack is from December 18 or later, download the small **update zip** (`Enhanced_SCPT_Versus_1.4_Update_2026-12-21h.zip`) from the release page and extract it over your game folder. It only replaces `System\dinput8.dll` and the readme and adds the crash analyzer, so your key bindings, controller buttons and other settings stay as they are. With an older pack, download the full pack and extract it to a new folder. Everyone playing together should be on the same version.
+**Updating from an earlier pack?** If your pack is from December 18 or later, download the **update zip** (`Enhanced_SCPT_Versus_1.4_Update_2026-12-24.zip`) from the release page and extract it over your game folder. It replaces `System\dinput8.dll`, the readme and the changed map files and adds the new maps, so your key bindings, controller buttons and other settings stay as they are. With an older pack, download the full pack and extract it to a new folder. Everyone playing together should be on the same version.
 
 ## Dedicated servers
 
@@ -268,6 +291,8 @@ https://github.com/bikedor/PC-Splinter-Cell-Pandora-Tomorrow-Revival
 - Server implementation based on DigitalCyberSoft / ubi-gs-go.
 - Online revival, dedicated and headless servers, controller support, mouse fix, widescreen 3D view and HUD, motion-tracking fix, frame rate fix, lock-out timer, knockout countdown, sticky camera sound fix, !resign, spectator chat, tazejump, !stuck, smooth mercenary recoil, the sound protection, the controller gadget menu and its button pictures, the shocker roll fix, the Xbox River Mall port and the replacement `eax.dll` by Dorian_D.
 - Silent mine fixes in the maps by neku.
-- Station and Orphanage PC ports from PS2 Splinter Cell Chaos Theory by Dorian_D, with the PS2-version map files of **johnpork** ([@Lumbridge](https://github.com/Lumbridge), creator of the SCCT Map Manager) as reference. See also his work on the Chaos Theory decompilation: [OpenSCCT / scct-decomp](https://github.com/OpenSCCT/scct-decomp).
+- Station, Orphanage, Factory and Missile Strike PC ports from PS2 Splinter Cell Chaos Theory by Dorian_D, with the PS2-version map files of **johnpork** ([@Lumbridge](https://github.com/Lumbridge), creator of the SCCT Map Manager) as reference. See also his work on the Chaos Theory decompilation: [OpenSCCT / scct-decomp](https://github.com/OpenSCCT/scct-decomp).
+- Death Valley found by (ghost writer) and passed on by neku; its author is unknown.
+- Voice codec: Opus (opus-codec.org), BSD licence.
 - Development help from Claude (Anthropic) and Grok (xAI): reverse engineering, code, testing analysis and documentation.
 - DSOAL and OpenAL Soft by Chris Robinson and contributors (LGPL). Exact versions, sources and license texts are listed on the release page and in the pack's `Licenses` folder.
