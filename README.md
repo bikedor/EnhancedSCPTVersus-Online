@@ -12,7 +12,7 @@ Gameplay, bug fixes and maps are Josh's work. This pack adds what's needed to pl
 
 Work in progress. Online play is much more reliable than in earlier builds, but expect the odd connection gremlin while testing continues.
 
-## New in the December 24 update (build 164)
+## New in the December 24 update (build 166)
 
 Please update so that everyone stays on the same build. It has three new maps and newer files for Station and Orphanage, and a player whose map files differ from the server's cannot load that map. **Already have the pack?** Use the update zip (see Quick start): it keeps your key bindings and settings. **Server owners:** update the server's `dinput8.dll` and map files too.
 
@@ -27,6 +27,7 @@ Please update so that everyone stays on the same build. It has three new maps an
 - **The mercenary's flashlight no longer shines through thin walls and doors.** Props lit at a shallow angle can look a little darker than before, and a player standing right behind a thin wall can still catch a faint light. If the light looks wrong on your PC, set `LightThroughWalls=1` under `[Display]` in `System\pt_controller.ini` and tell us.
 - **Use / Leave prompt and the mercenary's mine menu** (found by neku). An earlier wheel scroll or the flashlight button no longer moves the selection by itself, and W/S work at every walking speed.
 - **Scoreboard.** F11, or hold Back on a controller, shows every player's lives and objectives or kills. F12 > Stats can also show frame rate, ping and network numbers.
+- **Real ping and jitter.** The network display (F12 > Stats > Show network) now shows the real round trip. The game's own ping rose to 200-350 ms whenever the other side had little to send, always in the lobby room and in quiet stretches of a match, although the line was the same. Only the display changed, nothing about the network. Jitter shows "--" in the lobby room, where there are too few packets to measure it.
 - **Dedicated (headless) servers.** Tazejump protection now works fully, Revenge rematches start as fast as normal matches, and the "objectives locked" countdown starts over when the alarm goes off again. Voice in the lobby room now reaches both teams right after a server start: `Start headless server.bat` has a new start line, so server owners should replace theirs with the one in this pack.
 - **Smaller fixes.** Marker texts such as "Access denied" no longer tear apart; the hologram beam on River Mall no longer runs too fast above 30 frames a second; the laser beam picture no longer spills a faint square; Xbox River Mall's spy spawn and vents are quieter; the lock-out timer shows on the spy tutorial.
 
